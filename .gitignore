@@ -1,0 +1,8 @@
+# Ignore all GGUF model files
+*.gguf
+# Ignore environment variables file
+.env
+Tanmoy-3.2-1B
+Tanmoy-3.2-1B-GGUF_gguf
+Tanmoy-3.2-1B-GGUF
+unsloth_compiled_cache
